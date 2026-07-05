@@ -80,13 +80,13 @@ export const Projects: ProjectInterface[] = [
     techStack: ["React", "Javascript", "HTML 5", "CSS 3"],
     startDate: new Date("2024-01-01"),
     endDate: new Date("2024-06-01"),
-    companyLogoImg: "/projects/e-commerce/logo.png",
+    companyLogoImg: "/e-zone.jpeg",
     pagesInfoArr: [
       {
         title: "Shopping Experience",
         description:
           "Modern product browsing, cart, and checkout flows built with React.",
-        imgArr: ["/projects/e-commerce/logo.png"],
+        imgArr: ["/e-zone.jpeg"],
       },
     ],
     descriptionDetails: {
