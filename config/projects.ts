@@ -108,7 +108,7 @@ export const Projects: ProjectInterface[] = [
     category: ["Full Stack", "Web Dev", "UI/UX"],
     shortDescription:
       "A full-featured food blog application with user authentication and rich text editing.",
-    websiteLink: "https://food-app-frontend-jzem.onrender.com",
+    websiteLink: "https://food-app-ruddy-eta.vercel.app",
     githubLink: "https://github.com/satishmadhunala1/Food-app",
     techStack: [
       "React",
